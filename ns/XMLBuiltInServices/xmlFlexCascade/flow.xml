@@ -260,7 +260,7 @@
 
   <!-- nodes -->
 
-<MAPSET NAME="MapSet" OVERWRITE="false" VARIABLES="false" GLOBALVARIABLES="false" FIELD="/xmldata;1;0">
+<MAPSET NAME="MapSet" OVERWRITE="true" VARIABLES="false" GLOBALVARIABLES="false" FIELD="/xmldata;1;0">
   <DATA ENCODING="XMLValues" I18N="true">
 
 <Values version="2.0">
@@ -284,9 +284,6 @@
 </Values>
 </DATA>
 </MAPSET>
-
-<MAPCOPY FROM="/xmlString;1;0" TO="/xmldata;1;0">
-</MAPCOPY>
 </MAP>
 
 <MAP MODE="OUTPUT">
